@@ -1,0 +1,35 @@
+/* a {
+    display: block;
+}
+
+p,div,section {
+    display: inline;
+} */
+
+span {
+    background-color: gold;
+    width: 100%;
+    display: inline-block;
+}
+
+p {
+    display: none;
+}
+
+.loader {
+    width: 2rem;
+    height: 2rem;
+    border: 3px solid rgb(189, 189, 189);
+    border-top: 3px solid black; 
+    border-radius: 100%;
+    animation: loading 1s ease-in-out infinite;
+
+}
+@keyframes loading{
+    from{
+        transform: rotate(360deg);
+    }
+    to{
+        transform: rotate(0deg);
+    }
+}
